@@ -298,5 +298,55 @@
     "caption": "Benieuwd hoe het werkt?\n\nIn een korte demo laat ik zien hoe je in één dag je eerste digitale productpaspoort met een vaste QR-code publiceert.\n\nStuur me een bericht of vraag een demo aan op veripasso.com.",
     "link": "https://www.veripasso.com/#start",
     "hashtags": "#Demo #DPP #VeriPasso #SaaS"
+  },
+  {
+    "date": "2026-12-01",
+    "style": "myth",
+    "kicker": "Mythe of feit",
+    "headline": "\"Elke batterij krijgt een paspoort.\"",
+    "sub": "Feit: alleen EV-, LMT- en industriële batterijen boven 2 kWh",
+    "caption": "Mythe: elke batterij heeft vanaf 18 februari 2027 een digitaal paspoort nodig.\n\nFeit: het geldt voor EV-batterijen, batterijen voor licht vervoer (zoals e-bikes en e-steps) en industriële batterijen boven 2 kWh.\n\nDraagbare batterijen en startaccu's hebben geen batterijpaspoort nodig.\n\nHeb je twijfel? Doe de gratis DPP-check op veripasso.com, dan weet je binnen een minuut waar je staat.\n\nIk zie hier in gesprekken regelmatig verwarring over. Welke batterijen breng jij op de markt?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#DPP #Batterijpaspoort #Batterijverordening #Ebike #Batteryregulation"
+  },
+  {
+    "date": "2026-12-02",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Jij bepaalt wie wat ziet",
+    "sub": "Toegangsniveaus per gegeven in je paspoort",
+    "caption": "Niet alles in een productpaspoort is voor iedereen bedoeld.\n\nIn VeriPasso stel je per gegeven een toegangsniveau in. Wat openbaar mag zijn, zie je met een scan van de QR-code. De rest blijft voor wie het mag zien.\n\nZo houd je controle over je gegevens, zonder dat je een app nodig hebt.\n\nDat vind ik zelf een van de belangrijkste dingen aan een goed paspoort: transparant waar het kan, afgeschermd waar het moet.\n\nWelke gegevens zou jij afschermen?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#DPP #VeriPasso #Dataprivacy #Productpaspoort #Transparency"
+  },
+  {
+    "date": "2026-12-03",
+    "style": "countdown",
+    "kicker": "Batterijpaspoort",
+    "headline": "Nog 77 dagen",
+    "sub": "Tot het batterijpaspoort op 18 februari 2027",
+    "caption": "Nog 77 dagen tot 18 februari 2027.\n\nDan heeft elke EV-batterij, LMT-batterij en industriële batterij boven 2 kWh een digitaal paspoort nodig.\n\nGegevens van leveranciers verzamelen kost vaak de meeste tijd. Begin dus vandaag.\n\nIk help je graag op weg. Stuur me gerust een bericht als je niet weet waar je moet beginnen.\n\nIn mijn gids lees je stap voor stap wat je kunt regelen. Waar loop jij nu tegenaan?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#DPP #Batterijpaspoort #Countdown #Batteryregulation #ESPR"
+  },
+  {
+    "date": "2026-12-04",
+    "style": "tip",
+    "kicker": "Tip van de dag",
+    "headline": "Per batterij, niet per model",
+    "sub": "Elke batterij krijgt een eigen unieke code",
+    "caption": "Tip voor wie batterijen op de markt brengt:\n\nHet batterijpaspoort hoort bij elke afzonderlijke batterij. Twee batterijen van hetzelfde model hebben dus elk een eigen paspoort en een eigen unieke code.\n\nRegel dat vroeg in je productieproces, dan voorkom je gedoe achteraf.\n\nIk merk dat dit in de praktijk vaak onderschat wordt, juist omdat het bij kleine series nog goed met de hand lijkt te kunnen.\n\nHoe borg jij nu unieke codes per stuk?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#DPP #Batterijpaspoort #Tip #Productie #Traceability"
+  },
+  {
+    "date": "2026-12-07",
+    "style": "timeline",
+    "kicker": "Tijdlijn",
+    "headline": "Van wet naar praktijk",
+    "sub": "Juli 2024: ESPR · Juli 2026: EU-register · 18 feb 2027: batterijpaspoort",
+    "caption": "Het digitale productpaspoort komt stap voor stap dichterbij.\n\n📅 Juli 2024: de ESPR treedt in werking\n📅 Juli 2026: het Europese DPP-register draait\n📅 18 februari 2027: het batterijpaspoort wordt verplicht\n\nNa de batterijen volgen andere productgroepen, per productgroep vastgesteld. Daarvan zijn de data nog niet allemaal bekend.\n\nIk blijf de ontwikkelingen volgen en deel elke belangrijke stap hier. Zo mis je niets.\n\nWaar sta jij op deze tijdlijn?",
+    "link": "https://www.veripasso.com/blog/eu-dpp-register-live",
+    "hashtags": "#DPP #ESPR #Tijdlijn #EUregulation #Productpaspoort"
   }
 ]
