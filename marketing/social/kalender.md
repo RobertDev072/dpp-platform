@@ -793,3 +793,26 @@ In mijn gids lees je wat je precies moet regelen. Heb je al een plan?
 
 #DPP #Batterijpaspoort #Countdown #Batteryregulation #ESPR
 ```
+
+---
+
+## vrijdag 2026-12-18: Begin met een lijst van je producten
+
+Afbeelding: `out/44-2026-12-18.png`  
+Link: https://www.veripasso.com/dpp-check
+
+```
+Een digitaal productpaspoort maken begint niet met software, maar met een lijst.
+
+1️⃣ Welke producten breng jij op de EU-markt?
+2️⃣ Welke productgroep is dat, en geldt daar al een deadline?
+3️⃣ Welke gegevens heb je al, en welke moet je nog bij leveranciers opvragen?
+
+Die drie vragen beantwoord je in een middag. En ze besparen je later weken zoeken.
+
+Wil je een snelle eerste indruk? De gratis DPP-check op veripasso.com geeft je in een minuut een richting.
+
+Wie maakt er dit weekend een eerste lijst?
+
+#DPP #DPPcheck #ESPR #Compliance #ProductPassport
+```
