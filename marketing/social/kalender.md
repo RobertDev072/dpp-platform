@@ -816,3 +816,24 @@ Wie maakt er dit weekend een eerste lijst?
 
 #DPP #DPPcheck #ESPR #Compliance #ProductPassport
 ```
+
+---
+
+## maandag 2026-12-21: Klaar voor je etiket: SVG, PNG of Data Matrix
+
+Afbeelding: `out/45-2026-12-21.png`  
+Link: https://www.veripasso.com
+
+```
+Je paspoort is klaar. En dan?
+
+In VeriPasso download je de code direct als SVG, PNG of Data Matrix. Klaar voor je etiket, verpakking of drukker.
+
+De code is vast: ook als je gegevens of je website later veranderen, blijft dezelfde QR-code naar je paspoort verwijzen. Je hoeft dus niets opnieuw te drukken.
+
+Ik bouw dit omdat een goede QR-code op het product het begin is van alles.
+
+Welk formaat gebruikt jouw drukker of etiketleverancier?
+
+#DPP #QRcode #DataMatrix #Verpakking #VeriPasso
+```
