@@ -298,5 +298,55 @@
     "caption": "Benieuwd hoe het werkt?\n\nIn een korte demo laat ik zien hoe je in één dag je eerste digitale productpaspoort met een vaste QR-code publiceert.\n\nStuur me een bericht of vraag een demo aan op veripasso.com.",
     "link": "https://www.veripasso.com/#start",
     "hashtags": "#Demo #DPP #VeriPasso #SaaS"
+  },
+  {
+    "date": "2026-12-10",
+    "style": "countdown",
+    "kicker": "Batterijpaspoort",
+    "headline": "Nog 70 dagen",
+    "sub": "Tot het batterijpaspoort verplicht wordt: 18 februari 2027",
+    "caption": "Nog 70 dagen tot 18 februari 2027.\n\nDan moet elke EV-batterij, e-bike-batterij en industriële batterij boven 2 kWh een eigen digitaal paspoort hebben.\n\nPer batterij, niet per model.\n\nDe meeste tijd gaat zitten in het opvragen van gegevens bij leveranciers. Dat kost vaak weken. Daar kun je vandaag al mee beginnen.\n\nHoe ver ben jij? Doe de gratis DPP-check op veripasso.com.",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #BatteryPassport #Countdown #DPP #Batteries"
+  },
+  {
+    "date": "2026-12-11",
+    "style": "myth",
+    "kicker": "Mythe of feit",
+    "headline": "\"Paspoort en registratie zijn hetzelfde.\"",
+    "sub": "Nee: je hebt allebei nodig",
+    "caption": "Mythe: \"Als ik mijn product in het EU-register zet, heb ik een paspoort.\"\n\nFeit: dat zijn twee aparte stappen.\n\nHet paspoort is wat je klant ziet na het scannen van de QR-code.\nDe registratie is de vermelding in het EU-register dat dat paspoort bestaat.\n\nHet register is een index, geen opslag van je paspoort zelf.\n\nIk legde het uit op de blog. Welke vraag over het register hoor jij het vaakst?",
+    "link": "https://www.veripasso.com/blog/eu-dpp-register-live",
+    "hashtags": "#DPP #EUregister #ESPR #Compliance #DigitalProductPassport"
+  },
+  {
+    "date": "2026-12-14",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Zie de registratiestatus per paspoort",
+    "sub": "Altijd overzicht wat al is geregistreerd",
+    "caption": "Een paspoort maken is stap één. Het registreren in het EU-register is stap twee.\n\nIn VeriPasso zie ik per paspoort de registratiestatus. Zo weet je in één oogopslag wat klaar is en wat nog moet.\n\nGeen losse lijstjes of spreadsheets meer om bij te houden.\n\nMinder uitzoeken, meer zekerheid richting de deadline.\n\nHoe houd jij nu bij wat er al is geregistreerd?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#VeriPasso #DPP #Registratie #ESPR #SaaS"
+  },
+  {
+    "date": "2026-12-15",
+    "style": "tip",
+    "kicker": "Tip",
+    "headline": "Oefen vóór de deadline",
+    "sub": "Het EU-register heeft een testomgeving",
+    "caption": "Tip voor wie met batterijen werkt: wacht niet tot februari om de koppeling met het EU-register te proberen.\n\nDe Europese Commissie biedt een testomgeving aan. Registreer daar een paar producten en ontdek wat er nog ontbreekt, terwijl er nog tijd is om het te herstellen.\n\nZo kom je niet in februari voor verrassingen te staan.\n\nBegin klein. Leer snel. Schaal daarna op.\n\nHeb jij al iets uitgeprobeerd in de testomgeving?",
+    "link": "https://www.veripasso.com/blog/eu-dpp-register-live",
+    "hashtags": "#DPP #Tip #EUregister #Batterijpaspoort #Compliance"
+  },
+  {
+    "date": "2026-12-16",
+    "style": "question",
+    "kicker": "Vraag",
+    "headline": "Welke batterijen verkoop jij?",
+    "sub": "EV, e-bike of industrieel > 2 kWh? Dan geldt het voor jou",
+    "caption": "Een snelle check voor de feestdagen.\n\nVerkoop of importeer je EV-batterijen, batterijen voor e-bikes en e-steps, of industriële batterijen boven 2 kWh (denk aan thuisbatterijen)?\n\nDan heb je vanaf 18 februari 2027 een paspoort per batterij nodig.\n\nTwijfel je? De gratis DPP-check geeft in een minuut antwoord.\n\nWelke batterijen zitten er in jouw assortiment? Laat het me weten in de reacties.",
+    "link": "https://www.veripasso.com/dpp-check",
+    "hashtags": "#Batterijpaspoort #DPP #Ebike #Thuisbatterij #DPPcheck"
   }
 ]
