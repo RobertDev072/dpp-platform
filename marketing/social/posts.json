@@ -298,5 +298,55 @@
     "caption": "Benieuwd hoe het werkt?\n\nIn een korte demo laat ik zien hoe je in één dag je eerste digitale productpaspoort met een vaste QR-code publiceert.\n\nStuur me een bericht of vraag een demo aan op veripasso.com.",
     "link": "https://www.veripasso.com/#start",
     "hashtags": "#Demo #DPP #VeriPasso #SaaS"
+  },
+  {
+    "date": "2026-12-11",
+    "style": "countdown",
+    "kicker": "Batterijpaspoort",
+    "headline": "Nog 69 dagen",
+    "sub": "tot het batterijpaspoort op 18 februari 2027",
+    "caption": "Nog 69 dagen tot 18 februari 2027.\n\nVanaf die dag heeft elke EV-batterij, elke LMT-batterij (e-bike, e-step) en elke industriële batterij boven 2 kWh een eigen digitaal paspoort nodig.\n\nVerkoop of importeer jij zulke batterijen? Dan is dit het moment om je leveranciersgegevens te verzamelen en een eerste test te doen.\n\nIk help je graag op weg. Hoe ver ben jij al?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #DPP #Batterijverordening #Ebike #ESPR"
+  },
+  {
+    "date": "2026-12-14",
+    "style": "tip",
+    "kicker": "Tip voor batterijen",
+    "headline": "Eén batterij, één paspoort",
+    "sub": "Regel unieke codes per batterij, niet per model",
+    "caption": "Een veelgemaakte denkfout bij het batterijpaspoort: één paspoort per model.\n\nHet paspoort hoort bij elke afzonderlijke batterij. Twee batterijen van hetzelfde model hebben dus elk een eigen unieke code.\n\nMijn tip: regel nu al hoe je die codes uitdeelt en op de batterij krijgt, en vraag je leveranciers vast om celgegevens, materialen en CO₂-voetafdruk.\n\nWelke stap kost bij jou de meeste tijd?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #DPP #Tips #QRcode #Batterijen"
+  },
+  {
+    "date": "2026-12-15",
+    "style": "myth",
+    "kicker": "Mythe of feit",
+    "headline": "\"Elke batterij krijgt een paspoort.\"",
+    "sub": "Alleen EV-, LMT- en industriële batterijen boven 2 kWh",
+    "caption": "Mythe of feit?\n\n\"Straks heeft elke batterij een digitaal paspoort.\"\n\nMythe. Het batterijpaspoort geldt voor EV-batterijen, batterijen voor licht vervoer (zoals e-bikes) en industriële batterijen boven 2 kWh.\n\nDraagbare batterijen, zoals in een telefoon of afstandsbediening, en startaccu's hebben geen paspoort nodig. Daarvoor gelden wel andere regels uit de Batterijverordening.\n\nTwijfel je of jouw batterij eronder valt? Doe de gratis DPP-check.",
+    "link": "https://www.veripasso.com/dpp-check",
+    "hashtags": "#Batterijpaspoort #Mythe #DPP #Batterijverordening #DPPcheck"
+  },
+  {
+    "date": "2026-12-16",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Altijd zien hoe het ervoor staat",
+    "sub": "Volledigheidsscore en registerstatus per paspoort",
+    "caption": "Wanneer is een paspoort eigenlijk af?\n\nIn VeriPasso zie je het per paspoort in één oogopslag: een volledigheidsscore laat zien wat er nog ontbreekt, en de registerstatus laat zien hoe het ervoor staat.\n\nGeen losse spreadsheets of giswerk, maar een duidelijk overzicht van wat nog moet.\n\nBenieuwd hoe dat eruitziet? Stuur me een bericht, dan laat ik het je zien.",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#VeriPasso #DPP #Compliance #SaaS #Productpaspoort"
+  },
+  {
+    "date": "2026-12-17",
+    "style": "question",
+    "kicker": "Even tussendoor",
+    "headline": "Welke batterijen breng jij op de markt?",
+    "sub": "E-bikes, thuisbatterijen of iets anders?",
+    "caption": "Een vraag aan jou die iets met batterijen doet:\n\nVerkoop je e-bikes, e-steps, thuisbatterijen of voertuigen? Of importeer je ze uit het buitenland?\n\nDan krijg je vanaf 18 februari 2027 te maken met het batterijpaspoort. Ik ben benieuwd waar jij tegenaan loopt, zodat ik er op de blog over kan schrijven.\n\nLaat het weten in de reacties, of check meteen wat voor jouw producten geldt.",
+    "link": "https://www.veripasso.com/dpp-check",
+    "hashtags": "#Batterijpaspoort #DPP #Ebike #Ondernemen #DPPcheck"
   }
 ]

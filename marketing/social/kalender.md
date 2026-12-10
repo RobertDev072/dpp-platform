@@ -513,3 +513,100 @@ Stuur me een bericht of vraag een demo aan op veripasso.com.
 
 #Demo #DPP #VeriPasso #SaaS
 ```
+
+---
+
+## vrijdag 2026-12-11: Nog 69 dagen
+
+Afbeelding: `out/31-2026-12-11.png`  
+Link: https://www.veripasso.com/blog/batterijpaspoort-2027
+
+```
+Nog 69 dagen tot 18 februari 2027.
+
+Vanaf die dag heeft elke EV-batterij, elke LMT-batterij (e-bike, e-step) en elke industriële batterij boven 2 kWh een eigen digitaal paspoort nodig.
+
+Verkoop of importeer jij zulke batterijen? Dan is dit het moment om je leveranciersgegevens te verzamelen en een eerste test te doen.
+
+Ik help je graag op weg. Hoe ver ben jij al?
+
+#Batterijpaspoort #DPP #Batterijverordening #Ebike #ESPR
+```
+
+---
+
+## maandag 2026-12-14: Eén batterij, één paspoort
+
+Afbeelding: `out/32-2026-12-14.png`  
+Link: https://www.veripasso.com/blog/batterijpaspoort-2027
+
+```
+Een veelgemaakte denkfout bij het batterijpaspoort: één paspoort per model.
+
+Het paspoort hoort bij elke afzonderlijke batterij. Twee batterijen van hetzelfde model hebben dus elk een eigen unieke code.
+
+Mijn tip: regel nu al hoe je die codes uitdeelt en op de batterij krijgt, en vraag je leveranciers vast om celgegevens, materialen en CO₂-voetafdruk.
+
+Welke stap kost bij jou de meeste tijd?
+
+#Batterijpaspoort #DPP #Tips #QRcode #Batterijen
+```
+
+---
+
+## dinsdag 2026-12-15: "Elke batterij krijgt een paspoort."
+
+Afbeelding: `out/33-2026-12-15.png`  
+Link: https://www.veripasso.com/dpp-check
+
+```
+Mythe of feit?
+
+"Straks heeft elke batterij een digitaal paspoort."
+
+Mythe. Het batterijpaspoort geldt voor EV-batterijen, batterijen voor licht vervoer (zoals e-bikes) en industriële batterijen boven 2 kWh.
+
+Draagbare batterijen, zoals in een telefoon of afstandsbediening, en startaccu's hebben geen paspoort nodig. Daarvoor gelden wel andere regels uit de Batterijverordening.
+
+Twijfel je of jouw batterij eronder valt? Doe de gratis DPP-check.
+
+#Batterijpaspoort #Mythe #DPP #Batterijverordening #DPPcheck
+```
+
+---
+
+## woensdag 2026-12-16: Altijd zien hoe het ervoor staat
+
+Afbeelding: `out/34-2026-12-16.png`  
+Link: https://www.veripasso.com
+
+```
+Wanneer is een paspoort eigenlijk af?
+
+In VeriPasso zie je het per paspoort in één oogopslag: een volledigheidsscore laat zien wat er nog ontbreekt, en de registerstatus laat zien hoe het ervoor staat.
+
+Geen losse spreadsheets of giswerk, maar een duidelijk overzicht van wat nog moet.
+
+Benieuwd hoe dat eruitziet? Stuur me een bericht, dan laat ik het je zien.
+
+#VeriPasso #DPP #Compliance #SaaS #Productpaspoort
+```
+
+---
+
+## donderdag 2026-12-17: Welke batterijen breng jij op de markt?
+
+Afbeelding: `out/35-2026-12-17.png`  
+Link: https://www.veripasso.com/dpp-check
+
+```
+Een vraag aan jou die iets met batterijen doet:
+
+Verkoop je e-bikes, e-steps, thuisbatterijen of voertuigen? Of importeer je ze uit het buitenland?
+
+Dan krijg je vanaf 18 februari 2027 te maken met het batterijpaspoort. Ik ben benieuwd waar jij tegenaan loopt, zodat ik er op de blog over kan schrijven.
+
+Laat het weten in de reacties, of check meteen wat voor jouw producten geldt.
+
+#Batterijpaspoort #DPP #Ebike #Ondernemen #DPPcheck
+```
