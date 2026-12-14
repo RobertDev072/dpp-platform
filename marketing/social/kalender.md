@@ -837,3 +837,107 @@ Welk formaat gebruikt jouw drukker of etiketleverancier?
 
 #DPP #QRcode #DataMatrix #Verpakking #VeriPasso
 ```
+
+---
+
+## dinsdag 2026-12-22: 4 dingen voor januari
+
+Afbeelding: `out/46-2026-12-22.png`  
+Link: https://www.veripasso.com/blog/batterijpaspoort-2027
+
+```
+Het jaar loopt af, maar het batterijpaspoort wacht niet.
+
+Mijn checklist voor de eerste weken van januari:
+
+📋 Maak een lijst van je producten
+🤝 Vraag je leveranciers om hun gegevens
+🔖 Regel een unieke code per batterij
+✅ Maak één testpaspoort
+
+Zo ben je op 18 februari 2027 niet de laatste die begint.
+
+Welke van de vier staat bij jou nog open?
+
+#DPP #Batterijpaspoort #Checklist #Compliance #ESPR
+```
+
+---
+
+## woensdag 2026-12-23: "Het DPP is alleen voor grote bedrijven."
+
+Afbeelding: `out/47-2026-12-23.png`  
+Link: https://www.veripasso.com/blog/welke-producten-krijgen-een-dpp
+
+```
+Mythe of feit?
+
+"Het digitale productpaspoort is iets voor grote bedrijven."
+
+Mythe. De regels gaan over producten: wie een product waarvoor een paspoort geldt op de EU-markt brengt, moet het regelen. Dat kan ook een klein merk, importeur of webshop zijn.
+
+Per productgroep verschilt wanneer het zover is. In mijn overzicht zie je welke producten wanneer aan de beurt zijn (verwacht, voor de meeste groepen).
+
+Twijfel je? Doe de gratis DPP-check.
+
+#DPP #Mythe #MKB #ESPR #Productpaspoort
+```
+
+---
+
+## donderdag 2026-12-24: Nog 56 dagen
+
+Afbeelding: `out/48-2026-12-24.png`  
+Link: https://www.veripasso.com/blog/batterijpaspoort-2027
+
+```
+Nog 56 dagen tot 18 februari 2027.
+
+Vanaf die dag heeft elke EV-batterij, LMT-batterij en industriële batterij boven 2 kWh een digitaal paspoort nodig.
+
+Ik wens je rustige feestdagen. En wil je tussendoor nog iets doen? Lees mijn gids over wat je precies moet regelen, dan begin je in januari met een voorsprong. Je hebt nog net genoeg tijd om het rustig aan te pakken.
+
+Hoe ver ben jij al?
+
+#DPP #Batterijpaspoort #Countdown #Batteryregulation
+```
+
+---
+
+## vrijdag 2026-12-25: Bedankt voor dit jaar
+
+Afbeelding: `out/49-2026-12-25.png`  
+Link: https://www.veripasso.com/blog
+
+```
+Fijne kerstdagen!
+
+Ik wil jullie bedanken voor het meelezen, de reacties en de vragen. Daar leer ik elke week van, en het maakt VeriPasso beter.
+
+In 2027 wordt het digitale productpaspoort voor het eerst echt verplicht, voor batterijen. Ik ga mijn best doen om het voor jou zo simpel mogelijk te maken.
+
+Genieten van een paar rustige dagen!
+
+Wat neem jij mee naar 2027?
+
+#BuildInPublic #DPP #VeriPasso #Ondernemen #Kerst
+```
+
+---
+
+## maandag 2026-12-28: Wat is jouw eerste stap in 2027?
+
+Afbeelding: `out/50-2026-12-28.png`  
+Link: https://www.veripasso.com/dpp-check
+
+```
+Nog 52 dagen tot het batterijpaspoort.
+
+Tussen kerst en oud en nieuw is een goed moment om te bedenken wat je in januari als eerste oppakt.
+
+Voor mij is dat: weten welke van je producten onder het DPP vallen. De gratis DPP-check geeft daar in een minuut duidelijkheid over.
+
+Wat is jouw eerste stap? Laat het me weten in de reacties.
+
+#DPP #DPPcheck #Batterijpaspoort #2027 #Ondernemen
+```
