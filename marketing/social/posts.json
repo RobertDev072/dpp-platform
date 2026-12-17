@@ -298,5 +298,155 @@
     "caption": "Benieuwd hoe het werkt?\n\nIn een korte demo laat ik zien hoe je in één dag je eerste digitale productpaspoort met een vaste QR-code publiceert.\n\nStuur me een bericht of vraag een demo aan op veripasso.com.",
     "link": "https://www.veripasso.com/#start",
     "hashtags": "#Demo #DPP #VeriPasso #SaaS"
+  },
+  {
+    "date": "2026-12-10",
+    "style": "countdown",
+    "kicker": "Batterijpaspoort",
+    "headline": "Nog 70 dagen",
+    "sub": "Tot het batterijpaspoort verplicht wordt: 18 februari 2027",
+    "caption": "Nog 70 dagen tot 18 februari 2027.\n\nDan moet elke EV-batterij, e-bike-batterij en industriële batterij boven 2 kWh een eigen digitaal paspoort hebben.\n\nPer batterij, niet per model.\n\nDe meeste tijd gaat zitten in het opvragen van gegevens bij leveranciers. Dat kost vaak weken. Daar kun je vandaag al mee beginnen.\n\nHoe ver ben jij? Doe de gratis DPP-check op veripasso.com.",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #BatteryPassport #Countdown #DPP #Batteries"
+  },
+  {
+    "date": "2026-12-11",
+    "style": "myth",
+    "kicker": "Mythe of feit",
+    "headline": "\"Paspoort en registratie zijn hetzelfde.\"",
+    "sub": "Nee: je hebt allebei nodig",
+    "caption": "Mythe: \"Als ik mijn product in het EU-register zet, heb ik een paspoort.\"\n\nFeit: dat zijn twee aparte stappen.\n\nHet paspoort is wat je klant ziet na het scannen van de QR-code.\nDe registratie is de vermelding in het EU-register dat dat paspoort bestaat.\n\nHet register is een index, geen opslag van je paspoort zelf.\n\nIk legde het uit op de blog. Welke vraag over het register hoor jij het vaakst?",
+    "link": "https://www.veripasso.com/blog/eu-dpp-register-live",
+    "hashtags": "#DPP #EUregister #ESPR #Compliance #DigitalProductPassport"
+  },
+  {
+    "date": "2026-12-14",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Zie de registratiestatus per paspoort",
+    "sub": "Altijd overzicht wat al is geregistreerd",
+    "caption": "Een paspoort maken is stap één. Het registreren in het EU-register is stap twee.\n\nIn VeriPasso zie ik per paspoort de registratiestatus. Zo weet je in één oogopslag wat klaar is en wat nog moet.\n\nGeen losse lijstjes of spreadsheets meer om bij te houden.\n\nMinder uitzoeken, meer zekerheid richting de deadline.\n\nHoe houd jij nu bij wat er al is geregistreerd?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#VeriPasso #DPP #Registratie #ESPR #SaaS"
+  },
+  {
+    "date": "2026-12-15",
+    "style": "tip",
+    "kicker": "Tip",
+    "headline": "Oefen vóór de deadline",
+    "sub": "Het EU-register heeft een testomgeving",
+    "caption": "Tip voor wie met batterijen werkt: wacht niet tot februari om de koppeling met het EU-register te proberen.\n\nDe Europese Commissie biedt een testomgeving aan. Registreer daar een paar producten en ontdek wat er nog ontbreekt, terwijl er nog tijd is om het te herstellen.\n\nZo kom je niet in februari voor verrassingen te staan.\n\nBegin klein. Leer snel. Schaal daarna op.\n\nHeb jij al iets uitgeprobeerd in de testomgeving?",
+    "link": "https://www.veripasso.com/blog/eu-dpp-register-live",
+    "hashtags": "#DPP #Tip #EUregister #Batterijpaspoort #Compliance"
+  },
+  {
+    "date": "2026-12-16",
+    "style": "question",
+    "kicker": "Vraag",
+    "headline": "Welke batterijen verkoop jij?",
+    "sub": "EV, e-bike of industrieel > 2 kWh? Dan geldt het voor jou",
+    "caption": "Een snelle check voor de feestdagen.\n\nVerkoop of importeer je EV-batterijen, batterijen voor e-bikes en e-steps, of industriële batterijen boven 2 kWh (denk aan thuisbatterijen)?\n\nDan heb je vanaf 18 februari 2027 een paspoort per batterij nodig.\n\nTwijfel je? De gratis DPP-check geeft in een minuut antwoord.\n\nWelke batterijen zitten er in jouw assortiment? Laat het me weten in de reacties.",
+    "link": "https://www.veripasso.com/dpp-check",
+    "hashtags": "#Batterijpaspoort #DPP #Ebike #Thuisbatterij #DPPcheck"
+  },
+  {
+    "date": "2026-12-17",
+    "style": "myth",
+    "kicker": "Mythe of feit?",
+    "headline": "\"Elke batterij krijgt een paspoort.\"",
+    "sub": "Mythe: draagbare batterijen en startaccu's hoeven niet",
+    "caption": "Mythe! Of eigenlijk: half waar.\n\nHet batterijpaspoort geldt voor EV-batterijen, batterijen voor licht vervoer (zoals e-bikes) en industriële batterijen boven 2 kWh.\n\nDraagbare batterijen (telefoon, afstandsbediening) en startaccu's hoeven er geen. Daarvoor gelden wel andere regels, zoals etikettering.\n\nEn let op: het paspoort hoort bij elke afzonderlijke batterij, niet bij het model.\n\nWist jij dat al?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Mythe #Batterijpaspoort #DPP #Batteries #Ebike"
+  },
+  {
+    "date": "2026-12-18",
+    "style": "countdown",
+    "kicker": "Batterijpaspoort",
+    "headline": "Nog 62 dagen",
+    "sub": "Tot 18 februari 2027",
+    "caption": "Nog 62 dagen tot 18 februari 2027, de dag dat het batterijpaspoort verplicht wordt.\n\nDe meeste tijd gaat niet zitten in het paspoort zelf, maar in het verzamelen van gegevens bij je leveranciers: chemie, materialen, CO₂-voetafdruk.\n\nWacht daar niet mee tot januari.\n\nWeet jij al welke batterijen van jou onder de regels vallen? Doe de gratis DPP-check.",
+    "link": "https://www.veripasso.com/dpp-check",
+    "hashtags": "#Batterijpaspoort #DPP #Countdown #Batteries #ESPR"
+  },
+  {
+    "date": "2026-12-21",
+    "style": "list",
+    "kicker": "Checklist",
+    "headline": "Batterijpaspoort in 5 stappen",
+    "sub": "Bepaal · Vraag op · Codes · Platform · Test",
+    "caption": "Je batterij valt onder het batterijpaspoort? Zo pak je het aan:\n\n1️⃣ Bepaal welke batterijen onder de regels vallen\n2️⃣ Vraag gegevens op bij je leveranciers\n3️⃣ Regel een unieke code per batterij\n4️⃣ Kies een platform dat versies bewaart en een QR-code geeft die blijft werken\n5️⃣ Test met een paar batterijen, ruim vóór februari\n\nWelke stap kost jou de meeste tijd?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #DPP #Checklist #Batteries #Compliance"
+  },
+  {
+    "date": "2026-12-22",
+    "style": "founder",
+    "kicker": "Achter de schermen",
+    "headline": "Mijn wens voor 2027",
+    "sub": "Compliance die gewoon werkt",
+    "caption": "Het jaar loopt bijna af. Tijd om vooruit te kijken.\n\nMijn wens voor 2027: dat het digitale productpaspoort voor jou geen last wordt, maar gewoon werkt.\n\nEén QR-code die blijft kloppen, gegevens die in de EU blijven en geen app nodig om te beginnen.\n\nDaar bouw ik elke dag aan.\n\nWat is jouw wens voor het nieuwe jaar?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#BuildInPublic #DPP #VeriPasso #Ondernemen"
+  },
+  {
+    "date": "2026-12-23",
+    "style": "statement",
+    "kicker": "Productgroepen",
+    "headline": "Na batterijen volgen meer producten",
+    "sub": "Staal, textiel, meubels, banden en meer: bekijk het overzicht",
+    "caption": "Het batterijpaspoort is pas het begin.\n\nDe ESPR en andere Europese regels brengen het digitale productpaspoort stap voor stap naar meer productgroepen: onder andere staal, aluminium, textiel, banden, meubels, matrassen en bouwproducten. Per groep verschilt de timing, en een deel is nog verwacht.\n\nIn mijn blog zet ik het overzicht op een rij.\n\nWelke productgroep volgt jij het scherpst?",
+    "link": "https://www.veripasso.com/blog/welke-producten-krijgen-een-dpp",
+    "hashtags": "#DPP #ESPR #Productgroepen #Duurzaamheid #Textiel"
+  },
+  {
+    "date": "2026-12-24",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Wie ziet welk gegeven?",
+    "sub": "Toegangsniveaus per gegeven in je paspoort",
+    "caption": "Niet alles in een paspoort is voor iedereen bedoeld.\n\nIn VeriPasso bepaal ik per gegeven wie het mag zien: de klant na het scannen van de QR-code, of alleen reparateurs, recyclers en toezichthouders.\n\nJe stelt het één keer in, per veld.\n\nZo blijft openbaar wat openbaar moet zijn en blijft de rest afgeschermd.\n\nEn voor jou geen app nodig om te beginnen.\n\nWelke gegevens wil jij zeker niet openbaar hebben?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#VeriPasso #DPP #Privacy #ESPR #SaaS"
+  },
+  {
+    "date": "2026-12-25",
+    "style": "founder",
+    "kicker": "Achter de schermen",
+    "headline": "Fijne feestdagen",
+    "sub": "Bedankt voor het meelezen en reageren",
+    "caption": "Fijne feestdagen!\n\nBedankt dat je dit jaar meelas, reageerde en vragen stelde over het digitale productpaspoort. Daar word ik elke keer blij van.\n\nIn januari gaan we met frisse energie richting 18 februari 2027.\n\nIk wens je rustige dagen met mensen die je dierbaar zijn, en hopelijk even geen e-mail.\n\nWat ga jij doen om even helemaal los te komen van werk?",
+    "link": "https://www.veripasso.com/blog",
+    "hashtags": "#Feestdagen #BuildInPublic #DPP #VeriPasso"
+  },
+  {
+    "date": "2026-12-28",
+    "style": "countdown",
+    "kicker": "Batterijpaspoort",
+    "headline": "Nog 52 dagen",
+    "sub": "Tot 18 februari 2027",
+    "caption": "Nog 52 dagen tot 18 februari 2027.\n\nDan moet elke EV-batterij, e-bike-batterij en industriële batterij boven 2 kWh een eigen digitaal paspoort hebben.\n\nBegin je na de feestdagen pas, dan houd je weinig tijd over voor het opvragen van gegevens bij leveranciers.\n\nMijn tip: plan deze week één uur om op te schrijven welke batterijen jij verkoopt en welke gegevens je nog mist.\n\nWat is jouw eerste stap in januari?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #DPP #Countdown #Batteries #ESPR"
+  },
+  {
+    "date": "2026-12-29",
+    "style": "tip",
+    "kicker": "Tip",
+    "headline": "Check je volledigheid",
+    "sub": "Zie per paspoort wat er nog ontbreekt",
+    "caption": "Tip voor de laatste dagen van het jaar: kijk welke gegevens in je paspoorten nog ontbreken.\n\nIn VeriPasso zie ik per paspoort een volledigheidsscore. Zo weet ik direct waar nog informatie van een leverancier mist, zonder alles handmatig na te lopen.\n\nBegin met de gegevens die het langst duren: chemie, materialen en CO₂-voetafdruk.\n\nHoe houd jij nu bij wat er nog mist?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#DPP #Tip #VeriPasso #Batterijpaspoort #Compliance"
+  },
+  {
+    "date": "2026-12-30",
+    "style": "timeline",
+    "kicker": "Route naar februari",
+    "headline": "Zo ga je het nieuwe jaar in",
+    "sub": "Januari: gegevens opvragen · Januari: testen · Begin februari: codes klaar · 18 feb: verplicht",
+    "caption": "Een simpele route naar 18 februari 2027:\n\n📅 Januari: vraag ontbrekende gegevens op bij leveranciers\n🧪 Januari: test met een paar batterijen, ook met de testomgeving van het EU-register\n🏷️ Begin februari: zorg dat de QR-codes klaar zijn voor je etiketten\n✅ 18 februari: het paspoort is verplicht\n\nKlinkt overzichtelijk, maar de tijd vliegt.\n\nWaar sta jij nu in deze route? Laat het me weten, of doe de gratis DPP-check.",
+    "link": "https://www.veripasso.com/dpp-check",
+    "hashtags": "#Batterijpaspoort #DPP #Roadmap #Batteries #DPPcheck"
   }
 ]

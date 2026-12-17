@@ -513,3 +513,210 @@ Stuur me een bericht of vraag een demo aan op veripasso.com.
 
 #Demo #DPP #VeriPasso #SaaS
 ```
+
+---
+
+## donderdag 2026-12-10: Nog 70 dagen
+
+Afbeelding: `out/31-2026-12-10.png`  
+Link: https://www.veripasso.com/blog/batterijpaspoort-2027
+
+```
+Nog 70 dagen tot 18 februari 2027.
+
+Dan moet elke EV-batterij, e-bike-batterij en industriële batterij boven 2 kWh een eigen digitaal paspoort hebben.
+
+Per batterij, niet per model.
+
+De meeste tijd gaat zitten in het opvragen van gegevens bij leveranciers. Dat kost vaak weken. Daar kun je vandaag al mee beginnen.
+
+Hoe ver ben jij? Doe de gratis DPP-check op veripasso.com.
+
+#Batterijpaspoort #BatteryPassport #Countdown #DPP #Batteries
+```
+
+---
+
+## vrijdag 2026-12-11: "Paspoort en registratie zijn hetzelfde."
+
+Afbeelding: `out/32-2026-12-11.png`  
+Link: https://www.veripasso.com/blog/eu-dpp-register-live
+
+```
+Mythe: "Als ik mijn product in het EU-register zet, heb ik een paspoort."
+
+Feit: dat zijn twee aparte stappen.
+
+Het paspoort is wat je klant ziet na het scannen van de QR-code.
+De registratie is de vermelding in het EU-register dat dat paspoort bestaat.
+
+Het register is een index, geen opslag van je paspoort zelf.
+
+Ik legde het uit op de blog. Welke vraag over het register hoor jij het vaakst?
+
+#DPP #EUregister #ESPR #Compliance #DigitalProductPassport
+```
+
+---
+
+## maandag 2026-12-14: Zie de registratiestatus per paspoort
+
+Afbeelding: `out/33-2026-12-14.png`  
+Link: https://www.veripasso.com
+
+```
+Een paspoort maken is stap één. Het registreren in het EU-register is stap twee.
+
+In VeriPasso zie ik per paspoort de registratiestatus. Zo weet je in één oogopslag wat klaar is en wat nog moet.
+
+Geen losse lijstjes of spreadsheets meer om bij te houden.
+
+Minder uitzoeken, meer zekerheid richting de deadline.
+
+Hoe houd jij nu bij wat er al is geregistreerd?
+
+#VeriPasso #DPP #Registratie #ESPR #SaaS
+```
+
+---
+
+## dinsdag 2026-12-15: Oefen vóór de deadline
+
+Afbeelding: `out/34-2026-12-15.png`  
+Link: https://www.veripasso.com/blog/eu-dpp-register-live
+
+```
+Tip voor wie met batterijen werkt: wacht niet tot februari om de koppeling met het EU-register te proberen.
+
+De Europese Commissie biedt een testomgeving aan. Registreer daar een paar producten en ontdek wat er nog ontbreekt, terwijl er nog tijd is om het te herstellen.
+
+Zo kom je niet in februari voor verrassingen te staan.
+
+Begin klein. Leer snel. Schaal daarna op.
+
+Heb jij al iets uitgeprobeerd in de testomgeving?
+
+#DPP #Tip #EUregister #Batterijpaspoort #Compliance
+```
+
+---
+
+## woensdag 2026-12-16: Welke batterijen verkoop jij?
+
+Afbeelding: `out/35-2026-12-16.png`  
+Link: https://www.veripasso.com/dpp-check
+
+```
+Een snelle check voor de feestdagen.
+
+Verkoop of importeer je EV-batterijen, batterijen voor e-bikes en e-steps, of industriële batterijen boven 2 kWh (denk aan thuisbatterijen)?
+
+Dan heb je vanaf 18 februari 2027 een paspoort per batterij nodig.
+
+Twijfel je? De gratis DPP-check geeft in een minuut antwoord.
+
+Welke batterijen zitten er in jouw assortiment? Laat het me weten in de reacties.
+
+#Batterijpaspoort #DPP #Ebike #Thuisbatterij #DPPcheck
+```
+
+---
+
+## donderdag 2026-12-17: "Elke batterij krijgt een paspoort."
+
+Afbeelding: `out/36-2026-12-17.png`  
+Link: https://www.veripasso.com/blog/batterijpaspoort-2027
+
+```
+Mythe! Of eigenlijk: half waar.
+
+Het batterijpaspoort geldt voor EV-batterijen, batterijen voor licht vervoer (zoals e-bikes) en industriële batterijen boven 2 kWh.
+
+Draagbare batterijen (telefoon, afstandsbediening) en startaccu's hoeven er geen. Daarvoor gelden wel andere regels, zoals etikettering.
+
+En let op: het paspoort hoort bij elke afzonderlijke batterij, niet bij het model.
+
+Wist jij dat al?
+
+#Mythe #Batterijpaspoort #DPP #Batteries #Ebike
+```
+
+---
+
+## vrijdag 2026-12-18: Nog 62 dagen
+
+Afbeelding: `out/37-2026-12-18.png`  
+Link: https://www.veripasso.com/dpp-check
+
+```
+Nog 62 dagen tot 18 februari 2027, de dag dat het batterijpaspoort verplicht wordt.
+
+De meeste tijd gaat niet zitten in het paspoort zelf, maar in het verzamelen van gegevens bij je leveranciers: chemie, materialen, CO₂-voetafdruk.
+
+Wacht daar niet mee tot januari.
+
+Weet jij al welke batterijen van jou onder de regels vallen? Doe de gratis DPP-check.
+
+#Batterijpaspoort #DPP #Countdown #Batteries #ESPR
+```
+
+---
+
+## maandag 2026-12-21: Batterijpaspoort in 5 stappen
+
+Afbeelding: `out/38-2026-12-21.png`  
+Link: https://www.veripasso.com/blog/batterijpaspoort-2027
+
+```
+Je batterij valt onder het batterijpaspoort? Zo pak je het aan:
+
+1️⃣ Bepaal welke batterijen onder de regels vallen
+2️⃣ Vraag gegevens op bij je leveranciers
+3️⃣ Regel een unieke code per batterij
+4️⃣ Kies een platform dat versies bewaart en een QR-code geeft die blijft werken
+5️⃣ Test met een paar batterijen, ruim vóór februari
+
+Welke stap kost jou de meeste tijd?
+
+#Batterijpaspoort #DPP #Checklist #Batteries #Compliance
+```
+
+---
+
+## dinsdag 2026-12-22: Mijn wens voor 2027
+
+Afbeelding: `out/39-2026-12-22.png`  
+Link: https://www.veripasso.com
+
+```
+Het jaar loopt bijna af. Tijd om vooruit te kijken.
+
+Mijn wens voor 2027: dat het digitale productpaspoort voor jou geen last wordt, maar gewoon werkt.
+
+Eén QR-code die blijft kloppen, gegevens die in de EU blijven en geen app nodig om te beginnen.
+
+Daar bouw ik elke dag aan.
+
+Wat is jouw wens voor het nieuwe jaar?
+
+#BuildInPublic #DPP #VeriPasso #Ondernemen
+```
+
+---
+
+## woensdag 2026-12-23: Na batterijen volgen meer producten
+
+Afbeelding: `out/40-2026-12-23.png`  
+Link: https://www.veripasso.com/blog/welke-producten-krijgen-een-dpp
+
+```
+Het batterijpaspoort is pas het begin.
+
+De ESPR en andere Europese regels brengen het digitale productpaspoort stap voor stap naar meer productgroepen: onder andere staal, aluminium, textiel, banden, meubels, matrassen en bouwproducten. Per groep verschilt de timing, en een deel is nog verwacht.
+
+In mijn blog zet ik het overzicht op een rij.
+
+Welke productgroep volgt jij het scherpst?
+
+#DPP #ESPR #Productgroepen #Duurzaamheid #Textiel
+```
