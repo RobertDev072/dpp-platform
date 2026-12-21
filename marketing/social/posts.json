@@ -298,5 +298,55 @@
     "caption": "Benieuwd hoe het werkt?\n\nIn een korte demo laat ik zien hoe je in één dag je eerste digitale productpaspoort met een vaste QR-code publiceert.\n\nStuur me een bericht of vraag een demo aan op veripasso.com.",
     "link": "https://www.veripasso.com/#start",
     "hashtags": "#Demo #DPP #VeriPasso #SaaS"
+  },
+  {
+    "date": "2026-12-01",
+    "style": "myth",
+    "kicker": "Mythe of feit?",
+    "headline": "\"Eén paspoort per batterijmodel is genoeg.\"",
+    "sub": "Mythe. Het batterijpaspoort hoort bij elke batterij.",
+    "caption": "Mythe: één digitaal paspoort per batterijmodel is genoeg.\n\nFeit: het batterijpaspoort hoort bij elke afzonderlijke batterij. Twee batterijen van hetzelfde model hebben elk een eigen paspoort met een eigen unieke code.\n\nDat geldt vanaf 18 februari 2027 voor EV-batterijen, batterijen voor licht vervoer en industriële batterijen boven 2 kWh.\n\nHoeveel batterijen verkoop jij per jaar? Reken het alvast door, dan weet je wat je te wachten staat.",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #BatteryPassport #DPP #Ebike #Thuisbatterij"
+  },
+  {
+    "date": "2026-12-02",
+    "style": "tip",
+    "kicker": "Tip van de week",
+    "headline": "Vraag je leveranciers nu om gegevens",
+    "sub": "Celproducent, materialen en CO₂-voetafdruk duren het langst",
+    "caption": "Mijn tip als je batterijen verkoopt: begin bij je leveranciers.\n\nVoor een digitaal paspoort heb je gegevens nodig over de celproducent, de materialen en de CO₂-voetafdruk. Die verzamelen duurt vaak het langst.\n\nDe software is dan het kleinste probleem.\n\nWelke gegevens wil jij als eerste opvragen? Of weet je nog niet welke je nodig hebt? Doe de gratis DPP-check op veripasso.com.",
+    "link": "https://www.veripasso.com/dpp-check",
+    "hashtags": "#DPP #Batterijpaspoort #Leveranciers #Duurzaamheid #DPPcheck"
+  },
+  {
+    "date": "2026-12-03",
+    "style": "countdown",
+    "kicker": "Batterijpaspoort",
+    "headline": "Nog 77 dagen",
+    "sub": "Tot 18 februari 2027: verplicht voor EV-, e-bike- en industriële batterijen > 2 kWh",
+    "caption": "Nog 77 dagen tot 18 februari 2027.\n\nVanaf die dag heeft elke EV-batterij, licht-vervoerbatterij (e-bikes, e-steps) en industriële batterij boven 2 kWh een eigen digitaal paspoort nodig.\n\nIk zie nog veel bedrijven die wachten. Maar de gegevens van leveranciers en de codes op de batterij kosten tijd.\n\nWaar sta jij nu? Lees de gids op onze blog of start met de gratis DPP-check.",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #BatteryPassport #Countdown #DPP #Ebike"
+  },
+  {
+    "date": "2026-12-04",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Eén QR-code die blijft werken",
+    "sub": "Vaste QR-code, ook als je paspoort verandert",
+    "caption": "Een QR-code op een product zit er jaren op. Dus moet hij blijven werken.\n\nIn VeriPasso krijgt elk paspoort een vaste QR-code. Verandert er iets aan je productgegevens? Dan maak je een nieuwe versie en blijft dezelfde code gewoon werken. Eerdere versies blijven bewaard.\n\nGeen app nodig: de klant scant en het paspoort opent in de browser.\n\nWelke gegevens van je producten veranderen het vaakst?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#QRcode #Versiebeheer #DPP #VeriPasso #Productinformatie"
+  },
+  {
+    "date": "2026-12-07",
+    "style": "list",
+    "kicker": "Stappenplan",
+    "headline": "5 stappen naar je batterijpaspoort",
+    "sub": "Bepalen · Leveranciers · Unieke codes · Platform kiezen · Testen",
+    "caption": "Zo pak je het batterijpaspoort aan:\n\n1. Bepaal welke batterijen eronder vallen\n2. Vraag gegevens op bij je leveranciers\n3. Regel unieke codes per batterij\n4. Kies een platform dat paspoorten per stuk aankan\n5. Test met een paar batterijen, ruim voor 18 februari 2027\n\nDe volledige uitleg staat op onze blog.\n\nBij welke stap loop jij nu vast?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #DPP #Stappenplan #BatteryPassport #Ondernemen"
   }
 ]
