@@ -298,5 +298,55 @@
     "caption": "Benieuwd hoe het werkt?\n\nIn een korte demo laat ik zien hoe je in één dag je eerste digitale productpaspoort met een vaste QR-code publiceert.\n\nStuur me een bericht of vraag een demo aan op veripasso.com.",
     "link": "https://www.veripasso.com/#start",
     "hashtags": "#Demo #DPP #VeriPasso #SaaS"
+  },
+  {
+    "date": "2026-12-23",
+    "style": "countdown",
+    "kicker": "Batterijpaspoort",
+    "headline": "Nog 57 dagen",
+    "sub": "tot het batterijpaspoort verplicht is (18 februari 2027)",
+    "caption": "Nog 57 dagen.\n\nOp 18 februari 2027 moet elke EV-batterij, e-bike-batterij en industriële batterij boven 2 kWh een eigen digitaal paspoort hebben.\n\nPer batterij. Niet per model.\n\nLeveranciersgegevens opvragen kost vaak de meeste tijd. Begin daar dus nu mee, ook tijdens de feestdagen.\n\nWeet je al of jouw product eronder valt? Doe de gratis DPP-check op veripasso.com.",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #BatteryPassport #DPP #Ebike #ESPR"
+  },
+  {
+    "date": "2026-12-24",
+    "style": "founder",
+    "kicker": "Achter de schermen",
+    "headline": "Bedankt voor dit jaar",
+    "sub": "Op naar 2027, het jaar van het batterijpaspoort",
+    "caption": "Kerstavond. Even stilstaan.\n\nIk ben dankbaar voor alle reacties, vragen en berichten die ik de afgelopen weken kreeg over het digitale productpaspoort.\n\nIn 2027 gaat het echt gebeuren: het eerste verplichte paspoort, voor batterijen, komt eraan. Ik blijf bouwen aan VeriPasso en blijf delen wat ik leer.\n\nFijne feestdagen! Wat wil jij in 2027 geregeld hebben?",
+    "link": "https://www.veripasso.com/blog",
+    "hashtags": "#BuildInPublic #DPP #VeriPasso #Ondernemen #2027"
+  },
+  {
+    "date": "2026-12-25",
+    "style": "myth",
+    "kicker": "Mythe of feit",
+    "headline": "\"Een DPP is gewoon een QR-code\"",
+    "sub": "Mythe: de code is alleen de ingang tot het paspoort",
+    "caption": "Mythe: een digitaal productpaspoort is gewoon een QR-code.\n\nFeit: de QR-code is alleen de deur. Het paspoort zelf is het online dossier erachter: materialen, duurzaamheid, reparatie en recycling.\n\nEn een deel van die gegevens is openbaar, een deel alleen voor bijvoorbeeld reparateurs, recyclers en toezichthouders.\n\nDe code op je product moet dus altijd blijven werken, ook als de gegevens veranderen.\n\nWelke mythe over het DPP hoor jij het vaakst?",
+    "link": "https://www.veripasso.com/blog/wat-is-een-digitaal-productpaspoort",
+    "hashtags": "#DPP #Mythe #DigitaalProductpaspoort #ESPR #QRcode"
+  },
+  {
+    "date": "2026-12-28",
+    "style": "list",
+    "kicker": "Checklist 2027",
+    "headline": "Batterijpaspoort in 5 stappen",
+    "sub": "Check welke batterijen · Vraag leveranciersdata · Unieke codes · Kies platform · Test ruim op tijd",
+    "caption": "Een goed voornemen voor het nieuwe jaar: het batterijpaspoort in 5 stappen.\n\n1️⃣ Bepaal welke batterijen eronder vallen\n2️⃣ Vraag gegevens op bij je leveranciers\n3️⃣ Regel unieke codes per batterij\n4️⃣ Kies een platform dat paspoorten per stuk aankan\n5️⃣ Test met een paar batterijen, ruim voor 18 februari 2027\n\nDe volledige uitleg staat op de blog. Bij welke stap zit jij nu?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #DPP #Checklist #Duurzaamheid #BatteryPassport"
+  },
+  {
+    "date": "2026-12-29",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Toegang per gegeven instellen",
+    "sub": "Openbaar voor iedereen, of alleen voor wie het mag zien",
+    "caption": "Niet elk gegeven in een paspoort is voor iedereen bedoeld.\n\nIn VeriPasso stel ik per gegeven het toegangsniveau in: openbaar voor wie de QR-code scant, of beperkt tot bijvoorbeeld reparateurs, recyclers of toezichthouders.\n\nDe klant hoeft er geen app voor te installeren. Scannen en klaar.\n\nWelke gegevens zou jij liever afschermen?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#DPP #VeriPasso #Dataprivacy #QRcode #SaaS"
   }
 ]
