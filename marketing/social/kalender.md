@@ -513,3 +513,108 @@ Stuur me een bericht of vraag een demo aan op veripasso.com.
 
 #Demo #DPP #VeriPasso #SaaS
 ```
+
+---
+
+## donderdag 2026-12-24: Nog 56 dagen
+
+Afbeelding: `out/31-2026-12-24.png`  
+Link: https://www.veripasso.com/blog/batterijpaspoort-2027
+
+```
+Terwijl velen nu aftellen naar kerst, tel ik af naar een andere datum: 18 februari 2027.
+
+Nog 56 dagen tot het batterijpaspoort verplicht wordt voor EV-batterijen, e-bike- en e-stepbatterijen en industriële batterijen boven 2 kWh.
+
+Per batterij een eigen paspoort, bereikbaar via een QR-code.
+
+Is je dossier al klaar? Of loop je nog tegen ontbrekende leveranciersgegevens aan? Laat het me weten in de reacties.
+
+Prettige feestdagen!
+
+#Batterijpaspoort #BatteryPassport #Ebike #DPP #ESPR
+```
+
+---
+
+## vrijdag 2026-12-25: Even stilstaan bij dit jaar
+
+Afbeelding: `out/32-2026-12-25.png`  
+Link: https://www.veripasso.com/blog
+
+```
+Fijne kerstdagen!
+
+Ik bouw VeriPasso om het digitale productpaspoort begrijpelijk en haalbaar te maken, ook voor kleine en middelgrote bedrijven.
+
+Dit jaar heb ik veel geleerd van jullie vragen. Over QR-codes, over leveranciersgegevens, over wat er precies in een paspoort hoort.
+
+Bedankt voor het meelezen en meedenken.
+
+Wat was voor jou dit jaar de belangrijkste les over het productpaspoort?
+
+#BuildInPublic #DPP #VeriPasso #Ondernemen #Duurzaamheid
+```
+
+---
+
+## maandag 2026-12-28: Een DPP is gewoon een QR-code
+
+Afbeelding: `out/33-2026-12-28.png`  
+Link: https://www.veripasso.com/blog/eu-dpp-register-live
+
+```
+Mythe: een digitaal productpaspoort is gewoon een QR-code op je product.
+
+Feit: de QR-code is alleen de toegang. Het paspoort zelf is het digitale dossier erachter, met onder meer materialen, duurzaamheid en reparatie-informatie.
+
+En er komt een tweede stap bij: registratie in het EU-register. Het paspoort is wat de klant ziet. De registratie laat zien dat het paspoort bestaat.
+
+Je hebt dus allebei nodig.
+
+Welke mythe over het DPP hoor jij het vaakst?
+
+#DPP #Mythe #Productpaspoort #ESPR #DigitalProductPassport
+```
+
+---
+
+## dinsdag 2026-12-29: Niet alles hoeft openbaar
+
+Afbeelding: `out/34-2026-12-29.png`  
+Link: https://www.veripasso.com
+
+```
+Een digitaal productpaspoort is deels openbaar en deels alleen voor bepaalde partijen, zoals reparateurs, recyclers en toezichthouders.
+
+Daarom kun je in VeriPasso per gegeven instellen wie het mag zien.
+
+De klant scant de QR-code en ziet direct het openbare deel. Zonder app.
+
+En de QR-code blijft altijd werken, ook als je de inhoud later aanpast.
+
+Welke gegevens zou jij liever niet openbaar maken?
+
+#DPP #VeriPasso #Toegangsrechten #QRcode #Datagovernance
+```
+
+---
+
+## woensdag 2026-12-30: Begin bij je leveranciers
+
+Afbeelding: `out/35-2026-12-30.png`  
+Link: https://www.veripasso.com/dpp-check
+
+```
+Mijn tip voor het einde van het jaar: begin met de gegevens van je leveranciers.
+
+Voor een batterijpaspoort heb je onder meer nodig: de chemie en materiaalsamenstelling, de CO₂-voetafdruk en het aandeel gerecycled materiaal.
+
+Dat opvragen kost vaak de meeste tijd, dus begin er vóór de jaarwisseling mee.
+
+Niet zeker welke producten onder de regels vallen? Doe eerst de gratis DPP-check.
+
+Wat is jouw eerste stap in januari?
+
+#DPP #Batterijpaspoort #Leveranciers #Tips #Compliance
+```
