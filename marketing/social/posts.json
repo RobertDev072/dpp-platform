@@ -298,5 +298,55 @@
     "caption": "Benieuwd hoe het werkt?\n\nIn een korte demo laat ik zien hoe je in één dag je eerste digitale productpaspoort met een vaste QR-code publiceert.\n\nStuur me een bericht of vraag een demo aan op veripasso.com.",
     "link": "https://www.veripasso.com/#start",
     "hashtags": "#Demo #DPP #VeriPasso #SaaS"
+  },
+  {
+    "date": "2026-12-24",
+    "style": "countdown",
+    "kicker": "Batterijpaspoort",
+    "headline": "Nog 56 dagen",
+    "sub": "tot het batterijpaspoort verplicht is: 18 februari 2027",
+    "caption": "Terwijl velen nu aftellen naar kerst, tel ik af naar een andere datum: 18 februari 2027.\n\nNog 56 dagen tot het batterijpaspoort verplicht wordt voor EV-batterijen, e-bike- en e-stepbatterijen en industriële batterijen boven 2 kWh.\n\nPer batterij een eigen paspoort, bereikbaar via een QR-code.\n\nIs je dossier al klaar? Of loop je nog tegen ontbrekende leveranciersgegevens aan? Laat het me weten in de reacties.\n\nPrettige feestdagen!",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #BatteryPassport #Ebike #DPP #ESPR"
+  },
+  {
+    "date": "2026-12-25",
+    "style": "founder",
+    "kicker": "Achter de schermen",
+    "headline": "Even stilstaan bij dit jaar",
+    "sub": "Bedankt voor het meelezen en meedenken",
+    "caption": "Fijne kerstdagen!\n\nIk bouw VeriPasso om het digitale productpaspoort begrijpelijk en haalbaar te maken, ook voor kleine en middelgrote bedrijven.\n\nDit jaar heb ik veel geleerd van jullie vragen. Over QR-codes, over leveranciersgegevens, over wat er precies in een paspoort hoort.\n\nBedankt voor het meelezen en meedenken.\n\nWat was voor jou dit jaar de belangrijkste les over het productpaspoort?",
+    "link": "https://www.veripasso.com/blog",
+    "hashtags": "#BuildInPublic #DPP #VeriPasso #Ondernemen #Duurzaamheid"
+  },
+  {
+    "date": "2026-12-28",
+    "style": "myth",
+    "kicker": "Mythe of feit",
+    "headline": "Een DPP is gewoon een QR-code",
+    "sub": "Mythe. De QR-code is alleen de toegangsdeur.",
+    "caption": "Mythe: een digitaal productpaspoort is gewoon een QR-code op je product.\n\nFeit: de QR-code is alleen de toegang. Het paspoort zelf is het digitale dossier erachter, met onder meer materialen, duurzaamheid en reparatie-informatie.\n\nEn er komt een tweede stap bij: registratie in het EU-register. Het paspoort is wat de klant ziet. De registratie laat zien dat het paspoort bestaat.\n\nJe hebt dus allebei nodig.\n\nWelke mythe over het DPP hoor jij het vaakst?",
+    "link": "https://www.veripasso.com/blog/eu-dpp-register-live",
+    "hashtags": "#DPP #Mythe #Productpaspoort #ESPR #DigitalProductPassport"
+  },
+  {
+    "date": "2026-12-29",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Niet alles hoeft openbaar",
+    "sub": "Toegangsniveaus per gegeven",
+    "caption": "Een digitaal productpaspoort is deels openbaar en deels alleen voor bepaalde partijen, zoals reparateurs, recyclers en toezichthouders.\n\nDaarom kun je in VeriPasso per gegeven instellen wie het mag zien.\n\nDe klant scant de QR-code en ziet direct het openbare deel. Zonder app.\n\nEn de QR-code blijft altijd werken, ook als je de inhoud later aanpast.\n\nWelke gegevens zou jij liever niet openbaar maken?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#DPP #VeriPasso #Toegangsrechten #QRcode #Datagovernance"
+  },
+  {
+    "date": "2026-12-30",
+    "style": "tip",
+    "kicker": "Tip",
+    "headline": "Begin bij je leveranciers",
+    "sub": "Gegevens opvragen duurt vaak het langst",
+    "caption": "Mijn tip voor het einde van het jaar: begin met de gegevens van je leveranciers.\n\nVoor een batterijpaspoort heb je onder meer nodig: de chemie en materiaalsamenstelling, de CO₂-voetafdruk en het aandeel gerecycled materiaal.\n\nDat opvragen kost vaak de meeste tijd, dus begin er vóór de jaarwisseling mee.\n\nNiet zeker welke producten onder de regels vallen? Doe eerst de gratis DPP-check.\n\nWat is jouw eerste stap in januari?",
+    "link": "https://www.veripasso.com/dpp-check",
+    "hashtags": "#DPP #Batterijpaspoort #Leveranciers #Tips #Compliance"
   }
 ]
