@@ -298,5 +298,55 @@
     "caption": "Benieuwd hoe het werkt?\n\nIn een korte demo laat ik zien hoe je in één dag je eerste digitale productpaspoort met een vaste QR-code publiceert.\n\nStuur me een bericht of vraag een demo aan op veripasso.com.",
     "link": "https://www.veripasso.com/#start",
     "hashtags": "#Demo #DPP #VeriPasso #SaaS"
+  },
+  {
+    "date": "2026-12-29",
+    "style": "countdown",
+    "kicker": "Aftellen",
+    "headline": "Nog 51 dagen",
+    "sub": "tot het batterijpaspoort verplicht is (18 februari 2027)",
+    "caption": "Nog 51 dagen tot 18 februari 2027.\n\nDan heeft elke batterij voor elektrische auto's, licht vervoer en industriële batterijen boven 2 kWh een eigen digitaal paspoort nodig, en moet dat paspoort ook geregistreerd zijn.\n\nIk zie dat de meeste tijd niet in het paspoort zelf zit, maar in het verzamelen van gegevens bij leveranciers.\n\nBegin je daar in januari mee, dan haal je het. Wacht je tot februari, dan wordt het krap.\n\nWelke gegevens ontbreken er bij jou nog?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #BatteryPassport #DPP #Countdown #Batteries"
+  },
+  {
+    "date": "2026-12-30",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Jij bepaalt wie wat ziet",
+    "sub": "Toegangsniveaus per gegeven in je paspoort",
+    "caption": "Niet elk gegeven in een productpaspoort is voor iedereen bedoeld.\n\nEen consument wil weten hoe hij het product repareert of recyclet. Een toezichthouder wil meer zien. En sommige bedrijfsgegevens wil je helemaal niet openbaar maken.\n\nDaarom stel je in VeriPasso per gegeven een toegangsniveau in. Eén QR-code, verschillende weergaves, afhankelijk van wie kijkt. Zo blijft je paspoort open waar het kan en beschermd waar het moet.\n\nWelke gegevens wil jij liever afschermen?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#DPP #Toegangsniveaus #Privacy #Compliance #VeriPasso"
+  },
+  {
+    "date": "2026-12-31",
+    "style": "founder",
+    "kicker": "Achter de schermen",
+    "headline": "Terugblik op 2026",
+    "sub": "Bedankt voor het meelezen en meedenken",
+    "caption": "Het is de laatste dag van het jaar, dus even terugkijken.\n\nIk bouwde dit jaar aan VeriPasso: een vaste QR-code per product, versiebeheer, een volledigheidsscore, toegangsniveaus per gegeven en registerstatus. Daarnaast de gratis DPP-check en een blog met uitleg over het EU-register en de batterijverordening.\n\nHet mooiste waren jullie reacties en vragen. Die bepalen wat ik daarna bouw.\n\nGoed uiteinde en tot in 2027!\n\nWat was jouw belangrijkste leermoment van 2026?",
+    "link": "https://www.veripasso.com/blog",
+    "hashtags": "#BuildInPublic #DPP #VeriPasso #Ondernemen #Terugblik"
+  },
+  {
+    "date": "2027-01-01",
+    "style": "myth",
+    "kicker": "Mythe of feit?",
+    "headline": "\"Mijn paspoort staat in het EU-register.\"",
+    "sub": "Mythe. Het register is een index, geen opslag.",
+    "caption": "Gelukkig nieuwjaar! Meteen een mythe om 2027 mee te starten.\n\nMythe: in het EU-register staat je hele productpaspoort.\n\nFeit: het register is een index. Daarin staan de unieke identificatiecode en een beperkte set registratiegegevens. Het paspoort zelf, met materialen, documenten en reparatie-informatie, blijft bij jou of je dienstverlener.\n\nTwee aparte stappen dus: het paspoort publiceren én het registreren. In VeriPasso zie je per paspoort de registerstatus.\n\nWist jij dit al?",
+    "link": "https://www.veripasso.com/blog/eu-dpp-register-live",
+    "hashtags": "#DPP #EUregister #ESPR #Nieuwjaar #DigitalProductPassport"
+  },
+  {
+    "date": "2027-01-04",
+    "style": "list",
+    "kicker": "Voorbereiding 2027",
+    "headline": "5 stappen naar je eerste paspoort",
+    "sub": "Inventariseren · Leveranciers vragen · Gegevens verzamelen · Publiceren · Registreren",
+    "caption": "Nieuw jaar, nieuw voornemen: je digitale productpaspoort op orde.\n\nMijn vijf stappen:\n\n1️⃣ Kijk welke producten een paspoort nodig hebben (de gratis DPP-check helpt)\n2️⃣ Vraag je leveranciers om de gegevens\n3️⃣ Verzamel alles op één plek\n4️⃣ Publiceer met een vaste QR-code\n5️⃣ Registreer in het EU-register\n\nStap 1 kost een minuut. Begin daar vandaag mee.\n\nOp welke stap zit jij nu?",
+    "link": "https://www.veripasso.com/dpp-check",
+    "hashtags": "#DPP #Checklist #ESPR #Voornemens #Compliance"
   }
 ]
