@@ -298,5 +298,55 @@
     "caption": "Benieuwd hoe het werkt?\n\nIn een korte demo laat ik zien hoe je in één dag je eerste digitale productpaspoort met een vaste QR-code publiceert.\n\nStuur me een bericht of vraag een demo aan op veripasso.com.",
     "link": "https://www.veripasso.com/#start",
     "hashtags": "#Demo #DPP #VeriPasso #SaaS"
+  },
+  {
+    "date": "2026-12-30",
+    "style": "countdown",
+    "kicker": "Batterijpaspoort",
+    "headline": "Nog 50 dagen",
+    "sub": "Tot het batterijpaspoort verplicht wordt op 18 februari 2027",
+    "caption": "Nog 50 dagen.\n\nOp 18 februari 2027 heeft elke EV-batterij, elke batterij voor licht vervoer (denk aan e-bikes) en elke industriële batterij boven 2 kWh een digitaal paspoort nodig.\n\nDat is het eerste echte DPP dat verplicht wordt in de EU.\n\nWat moet je nog doen?\n✅ Gegevens per batterij verzamelen\n✅ Afspreken wie het paspoort beheert\n✅ Een QR-code op de batterij zetten\n\nIk help je graag op weg. Hoe ver ben jij al met je voorbereiding?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#DPP #Batterijpaspoort #Batterijverordening #Countdown #ESPR"
+  },
+  {
+    "date": "2026-12-31",
+    "style": "myth",
+    "kicker": "Mythe of feit",
+    "headline": "Een DPP is gewoon een QR-code",
+    "sub": "Mythe. De QR-code is alleen de sleutel tot het paspoort.",
+    "caption": "Mythe: een digitaal productpaspoort is gewoon een QR-code.\n\nFeit: de QR-code is alleen de gegevensdrager. Het paspoort zelf is een online dossier met onder meer materialen, CO₂-voetafdruk, reparatie-informatie en documenten.\n\nHet mooie: je scant het met de camera van je telefoon. Geen app nodig.\n\nEn niet alles is voor iedereen zichtbaar. Consumenten zien de publieke informatie, reparateurs en toezichthouders mogelijk meer.\n\nWelke mythe over het DPP hoor jij het vaakst?",
+    "link": "https://www.veripasso.com/blog/wat-is-een-digitaal-productpaspoort",
+    "hashtags": "#DPP #Mythe #DigitaalProductpaspoort #QRcode #CircularEconomy"
+  },
+  {
+    "date": "2027-01-01",
+    "style": "founder",
+    "kicker": "Gelukkig 2027",
+    "headline": "2027: het jaar van het paspoort",
+    "sub": "Op 18 februari start het batterijpaspoort",
+    "caption": "Gelukkig nieuwjaar! 🎆\n\n2027 wordt het jaar waarin het digitale productpaspoort in de EU echt verplicht wordt, te beginnen met batterijen op 18 februari.\n\nIk bouw VeriPasso om dit voor fabrikanten, importeurs en webshops eenvoudig te maken: één plek voor je productgegevens en een vaste QR-code die altijd blijft werken.\n\nBedankt voor alle reacties, vragen en meedenken in 2026. Dat motiveert enorm.\n\nWat is jouw grootste DPP-vraag voor 2027?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#Nieuwjaar #BuildInPublic #DPP #VeriPasso #2027"
+  },
+  {
+    "date": "2027-01-04",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Toegangsniveaus per gegeven",
+    "sub": "Jij bepaalt wie welke informatie ziet",
+    "caption": "Niet elk gegeven in een productpaspoort is voor iedereen bedoeld.\n\nDaarom stel je in VeriPasso per gegeven het toegangsniveau in:\n\n🌍 Openbaar voor iedereen die de QR-code scant\n🔧 Alleen voor bijvoorbeeld reparateurs of recyclers\n🏛️ Alleen voor toezichthouders\n\nZo deel je wat moet, en houd je af wat niet hoeft.\n\nWelke informatie zou jij zeker niet openbaar willen maken?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#DPP #Toegangsrechten #Productdata #VeriPasso #SaaS"
+  },
+  {
+    "date": "2027-01-05",
+    "style": "list",
+    "kicker": "Batterijpaspoort",
+    "headline": "Welke batterijen vallen eronder?",
+    "sub": "EV-batterijen · E-bikes en e-steps · Industrieel boven 2 kWh · Per batterij",
+    "caption": "Heb jij met batterijen te maken? Dan wil je dit weten.\n\nVanaf 18 februari 2027 is een batterijpaspoort verplicht voor:\n\n🚗 batterijen voor elektrische voertuigen\n🚲 batterijen voor licht vervoer, zoals e-bikes en e-steps\n🏭 industriële batterijen boven 2 kWh, zoals thuisbatterijen\n\nHet paspoort hoort bij elke afzonderlijke batterij, niet bij het model. Twee batterijen van hetzelfde type hebben dus elk een eigen code.\n\nLees het hele overzicht in ons artikel. Welke batterijen breng jij op de markt?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #DPP #EBike #Energieopslag #Batterijverordening"
   }
 ]
