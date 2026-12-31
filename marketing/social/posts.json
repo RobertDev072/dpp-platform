@@ -298,5 +298,55 @@
     "caption": "Benieuwd hoe het werkt?\n\nIn een korte demo laat ik zien hoe je in één dag je eerste digitale productpaspoort met een vaste QR-code publiceert.\n\nStuur me een bericht of vraag een demo aan op veripasso.com.",
     "link": "https://www.veripasso.com/#start",
     "hashtags": "#Demo #DPP #VeriPasso #SaaS"
+  },
+  {
+    "date": "2027-01-01",
+    "style": "countdown",
+    "kicker": "Aftellen",
+    "headline": "Nog 48 dagen",
+    "sub": "tot het batterijpaspoort (18 februari 2027)",
+    "caption": "Gelukkig nieuwjaar! 🎆\n\nHet nieuwe jaar begint met een deadline: nog 48 dagen tot het batterijpaspoort.\n\nVanaf 18 februari 2027 heeft elke EV-batterij, e-bike-batterij en industriële batterij boven 2 kWh een eigen digitaal paspoort nodig.\n\nMijn tip: begin deze maand met het opvragen van gegevens bij je leveranciers. Dat kost meestal de meeste tijd.\n\nWat staat er bovenaan jouw lijstje voor 2027?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#Batterijpaspoort #DPP #Countdown #Batteries #2027"
+  },
+  {
+    "date": "2027-01-04",
+    "style": "myth",
+    "kicker": "Mythe of feit?",
+    "headline": "Een DPP is gewoon een QR-code",
+    "sub": "Mythe: de code is alleen de sleutel tot het paspoort",
+    "caption": "Mythe: een digitaal productpaspoort is gewoon een QR-code op je product.\n\nFeit: de QR-code is alleen de toegangspoort. Het paspoort zelf is het online dossier erachter: materialen, duurzaamheid, reparatie en recycling.\n\nZonder goede gegevens heb je dus alleen een mooi vierkantje.\n\nMet VeriPasso blijft de QR-code altijd werken, ook als je de inhoud later aanpast. Geen app nodig voor je klant.\n\nWelke mythe over het DPP hoor jij het vaakst?",
+    "link": "https://www.veripasso.com/blog/wat-is-een-digitaal-productpaspoort",
+    "hashtags": "#DPP #Mythe #DigitaalProductpaspoort #QRcode #ESPR"
+  },
+  {
+    "date": "2027-01-05",
+    "style": "feature",
+    "kicker": "Zo werkt VeriPasso",
+    "headline": "Toegangsniveaus per gegeven",
+    "sub": "Publiek, of alleen voor reparateurs en toezichthouders",
+    "caption": "Niet alles in een productpaspoort is bedoeld voor iedereen.\n\nDaarom kun je in VeriPasso per gegeven kiezen wie het mag zien. Wat de klant moet weten maak je openbaar. Gevoelige informatie, voor bijvoorbeeld reparateurs, recyclers of toezichthouders, houd je afgeschermd.\n\nZo deel je precies genoeg, en niet meer.\n\nWelke gegevens wil jij liever afschermen?",
+    "link": "https://www.veripasso.com",
+    "hashtags": "#DPP #VeriPasso #Dataprivacy #Transparantie #SaaS"
+  },
+  {
+    "date": "2027-01-06",
+    "style": "tip",
+    "kicker": "Tip",
+    "headline": "Vraag je leveranciers nu al",
+    "sub": "Gegevensverzameling duurt vaak het langst",
+    "caption": "Tip voor iedereen met een batterijproduct: begin bij je leveranciers.\n\nVoor het paspoort heb je onder meer gegevens nodig over de celproducent, materialen en de CO₂-voetafdruk. Die liggen zelden kant-en-klaar bij je klaar.\n\nMaak een lijst, mail je leveranciers en plan er weken voor in. Het paspoort zelf maak je daarna zo.\n\nHeb jij al gegevens van je leveranciers binnen?",
+    "link": "https://www.veripasso.com/blog/batterijpaspoort-2027",
+    "hashtags": "#DPP #Batterijpaspoort #Leveranciers #Supplychain #Tip"
+  },
+  {
+    "date": "2027-01-07",
+    "style": "list",
+    "kicker": "Checklist",
+    "headline": "Klaar voor het batterijpaspoort?",
+    "sub": "Bepaal je batterijen · Vraag gegevens op · Unieke codes · Kies platform · Test",
+    "caption": "Je checklist voor het batterijpaspoort:\n\n1️⃣ Bepaal welke batterijen eronder vallen\n2️⃣ Vraag gegevens op bij leveranciers\n3️⃣ Regel een unieke code per batterij\n4️⃣ Kies een platform dat versies bewaart en een vaste QR-code geeft\n5️⃣ Test met een paar batterijen, ruim voor 18 februari\n\nNiet zeker of jouw product eronder valt? De gratis DPP-check geeft in een minuut antwoord.\n\nWelke stap is voor jou de lastigste?",
+    "link": "https://www.veripasso.com/dpp-check",
+    "hashtags": "#Batterijpaspoort #DPP #Checklist #DPPcheck #Batteries"
   }
 ]
